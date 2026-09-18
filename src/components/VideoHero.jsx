@@ -132,6 +132,12 @@ export default function VideoHero() {
         </p>
 
         <div className={`flex flex-col sm:flex-row gap-4 w-full sm:w-auto items-center justify-center transition-all duration-700 delay-300 ${isRevealed ? 'opacity-100 translate-y-0' : 'opacity-0 translate-y-5'}`}>
+          <a
+            href="/forge/"
+            className="inline-flex items-center justify-center rounded-full border border-[#D97757] px-8 py-3.5 text-xs font-semibold uppercase tracking-wider text-[#191919] hover:bg-[#D97757]/10 transition-colors w-full sm:w-auto"
+          >
+            Design My AI Team
+          </a>
           <button
             onClick={scrollToContact}
             className="relative group overflow-hidden rounded-full bg-[#191919] hover:bg-[#333] transition-all hover-mini shadow-lg shadow-[#191919]/10 w-full sm:w-auto"

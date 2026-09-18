@@ -59,5 +59,10 @@
 /ai-resume                 /ai-resume.html                200!
 
 # SPA fallback for React Router deep links (no extension).
+# Forge is a standalone intake. Its saved-design routes require this shell.
+/forge                      /forge/index.html             200!
+/forge/                     /forge/index.html             200!
+/forge/designs/*            /forge/index.html             200!
+
 # Order matters: this rule only applies after the asset rules above miss.
 /*                         /index.html                    200
